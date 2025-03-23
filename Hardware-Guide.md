@@ -19,10 +19,8 @@
 
 ## Circuit Diagram
 
-```
 ![image](https://github.com/user-attachments/assets/1ada3f96-3527-425f-844c-81e6a2c3ca59)
 
-```
 
 ## Pin Configuration
 
